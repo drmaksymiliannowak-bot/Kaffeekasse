@@ -2,9 +2,9 @@
  "paymentLink": "https://paypal.me/nowak10",
  "summary": {
   "startBalance": 303.74,
-  "income": 739.8,
+  "income": 749.8,
   "expenses": 717.26,
-  "balance": 326.28,
+  "balance": 336.28,
   "byCategory": [
    {
     "category": "Kaffeebohnen",
@@ -65,7 +65,7 @@
     "expenses": 163.43
    },
    "2026-11": {
-    "income": 127.0,
+    "income": 137.0,
     "expenses": 9.78
    },
    "2026-12": {
@@ -241,6 +241,10 @@
      "amount": 10
     },
     "2026-10": {
+     "status": "paid",
+     "amount": 10
+    },
+    "2026-11": {
      "status": "paid",
      "amount": 10
     }
