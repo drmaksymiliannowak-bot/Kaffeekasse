@@ -2,13 +2,13 @@
  "paymentLink": "https://paypal.me/nowak10",
  "summary": {
   "startBalance": 303.74,
-  "income": 749.8,
-  "expenses": 717.26,
-  "balance": 336.28,
+  "income": 761.8,
+  "expenses": 769.23,
+  "balance": 296.31,
   "byCategory": [
    {
     "category": "Kaffeebohnen",
-    "amount": 490.23
+    "amount": 542.19
    },
    {
     "category": "Sonstiges",
@@ -20,7 +20,7 @@
    },
    {
     "category": "Milch & Hafermilch",
-    "amount": 31.15
+    "amount": 31.16
    },
    {
     "category": "Zucker & Süßungsmittel",
@@ -69,8 +69,8 @@
     "expenses": 9.78
    },
    "2026-12": {
-    "income": 25.0,
-    "expenses": 0.0
+    "income": 37.0,
+    "expenses": 51.97
    },
    "2027-01": {
     "income": 35.0,
@@ -491,13 +491,17 @@
   {
    "id": "m_1793131982853",
    "name": "Vladimir Keller (Logistiker)",
-   "rate": 10,
+   "rate": 12,
    "startMonth": "2026-11",
    "endMonth": "",
    "months": {
     "2026-11": {
      "status": "paid",
      "amount": 10
+    },
+    "2026-12": {
+     "status": "paid",
+     "amount": 12
     }
    }
   },
@@ -558,6 +562,10 @@
     "2026-11": {
      "status": "paid",
      "amount": 10
+    },
+    "2026-12": {
+     "status": "skip",
+     "amount": 0
     }
    }
   }
