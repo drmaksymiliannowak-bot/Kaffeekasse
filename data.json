@@ -3,24 +3,24 @@
  "summary": {
   "startBalance": 303.74,
   "income": 761.8,
-  "expenses": 769.23,
-  "balance": 296.31,
+  "expenses": 882.14,
+  "balance": 183.4,
   "byCategory": [
    {
     "category": "Kaffeebohnen",
-    "amount": 542.19
+    "amount": 646.11
    },
    {
     "category": "Sonstiges",
     "amount": 148.0
    },
    {
-    "category": "Reinigung & Entkalker",
-    "amount": 33.5
+    "category": "Milch & Hafermilch",
+    "amount": 40.15
    },
    {
-    "category": "Milch & Hafermilch",
-    "amount": 31.16
+    "category": "Reinigung & Entkalker",
+    "amount": 33.5
    },
    {
     "category": "Zucker & Süßungsmittel",
@@ -70,7 +70,7 @@
    },
    "2026-12": {
     "income": 37.0,
-    "expenses": 51.97
+    "expenses": 164.88
    },
    "2027-01": {
     "income": 35.0,
