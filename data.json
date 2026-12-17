@@ -3,12 +3,12 @@
  "summary": {
   "startBalance": 303.74,
   "income": 781.8,
-  "expenses": 1014.25,
-  "balance": 71.29,
+  "expenses": 992.89,
+  "balance": 92.65,
   "byCategory": [
    {
     "category": "Kaffeebohnen",
-    "amount": 723.39
+    "amount": 702.03
    },
    {
     "category": "Sonstiges",
@@ -70,7 +70,7 @@
    },
    "2026-12": {
     "income": 67.0,
-    "expenses": 296.99
+    "expenses": 275.63
    },
    "2027-01": {
     "income": 35.0,
