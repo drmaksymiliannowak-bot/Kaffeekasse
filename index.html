@@ -315,7 +315,7 @@ function updatePay() {
     $('foot').textContent = 'Daten konnten nicht geladen werden.';
     return;
   }
-  data.members.slice().sort((a, b) => a.name.localeCompare(b.name, 'de')).forEach(m => {
+  data.members.filter(m => !m.endMonth || m.endMonth >= new Date().getFullYear() + '-01').sort((a, b) => a.name.localeCompare(b.name, 'de')).forEach(m => {
     const o = document.createElement('option');
     o.value = m.id; o.textContent = m.name;
     $('who').appendChild(o);

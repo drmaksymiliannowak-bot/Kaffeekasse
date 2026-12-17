@@ -2,17 +2,17 @@
  "paymentLink": "https://paypal.me/nowak10",
  "summary": {
   "startBalance": 303.74,
-  "income": 761.8,
-  "expenses": 882.14,
-  "balance": 183.4,
+  "income": 781.8,
+  "expenses": 1014.25,
+  "balance": 71.29,
   "byCategory": [
    {
     "category": "Kaffeebohnen",
-    "amount": 646.11
+    "amount": 723.39
    },
    {
     "category": "Sonstiges",
-    "amount": 148.0
+    "amount": 202.83
    },
    {
     "category": "Milch & Hafermilch",
@@ -57,7 +57,7 @@
     "expenses": 0.0
    },
    "2026-09": {
-    "income": 85.0,
+    "income": 75.0,
     "expenses": 125.35
    },
    "2026-10": {
@@ -69,8 +69,8 @@
     "expenses": 9.78
    },
    "2026-12": {
-    "income": 37.0,
-    "expenses": 164.88
+    "income": 67.0,
+    "expenses": 296.99
    },
    "2027-01": {
     "income": 35.0,
@@ -137,6 +137,10 @@
     "2027-01": {
      "status": "paid",
      "amount": 10
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -194,6 +198,10 @@
     "2026-12": {
      "status": "skip",
      "amount": 0
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -237,8 +245,8 @@
      "amount": 0
     },
     "2026-09": {
-     "status": "paid",
-     "amount": 10
+     "status": "skip",
+     "amount": 0
     },
     "2026-10": {
      "status": "paid",
@@ -247,6 +255,14 @@
     "2026-11": {
      "status": "paid",
      "amount": 10
+    },
+    "2026-12": {
+     "status": "paid",
+     "amount": 10
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -308,6 +324,10 @@
     "2027-01": {
      "status": "paid",
      "amount": 10
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -369,6 +389,10 @@
     "2027-01": {
      "status": "paid",
      "amount": 5
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -410,6 +434,10 @@
     "2027-01": {
      "status": "paid",
      "amount": 10
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -468,6 +496,10 @@
     "2026-12": {
      "status": "paid",
      "amount": 10
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -485,6 +517,14 @@
     "2026-11": {
      "status": "paid",
      "amount": 10
+    },
+    "2026-12": {
+     "status": "paid",
+     "amount": 10
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -502,6 +542,10 @@
     "2026-12": {
      "status": "paid",
      "amount": 12
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -519,6 +563,10 @@
     "2026-12": {
      "status": "paid",
      "amount": 10
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -532,6 +580,14 @@
     "2026-11": {
      "status": "paid",
      "amount": 10
+    },
+    "2026-12": {
+     "status": "paid",
+     "amount": 10
+    },
+    "2027-08": {
+     "status": "skip",
+     "amount": 0
     }
    }
   },
@@ -540,7 +596,7 @@
    "name": "Ronaldinho",
    "rate": 10,
    "startMonth": "2026-11",
-   "endMonth": "",
+   "endMonth": "2026-12",
    "months": {
     "2026-11": {
      "status": "paid",
@@ -564,6 +620,10 @@
      "amount": 10
     },
     "2026-12": {
+     "status": "skip",
+     "amount": 0
+    },
+    "2027-08": {
      "status": "skip",
      "amount": 0
     }
